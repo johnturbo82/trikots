@@ -1,0 +1,50 @@
+@font-face {
+    font-family: "Open Sans";
+    font-weight: normal;
+    src: url("./assets/fonts/OpenSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Open Sans";
+    font-weight: bold;
+    src: url("./assets/fonts/OpenSans-Bold.ttf") format("truetype");
+}
+
+:root {
+    --color-panther-blue-background-dark: rgb(15 35 81 / 100%);
+    --color-panther-blue-background-light: rgb(32 144 254 / 100%);
+    --color-panther-blue-highlight: rgb(0 0 51 / 100%);
+    --color-panther-blue: rgb(14 28 69 / 100%);
+    --color-white-light: rgb(255 255 255 / 100%);
+    --color-white-dark: rgb(200 200 200 / 100%);
+    --content-width: 1200px;
+    --default-padding: 20px;
+    --default-margin: 20px;
+    --default-border-radius: 4px;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --background-color: var(--color-panther-blue-background-light);
+        --color-text: var(--color-white-light);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: var(--color-panther-blue-background-dark);
+        --color-text: var(--color-white-dark);
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--color-text);
+    font-family: "Open Sans", Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+}

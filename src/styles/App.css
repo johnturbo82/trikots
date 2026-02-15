@@ -1,0 +1,7 @@
+.container {
+    margin: 0 auto;
+    padding: var(--default-padding);
+    max-width: var(--content-width);
+    background-color: var(--color-panther-blue);
+    border-radius: var(--default-border-radius);
+}
